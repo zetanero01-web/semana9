@@ -1,0 +1,11 @@
+C:\Users\UCLAB825\Downloads\semana9\semana9\bin\Debug\semana9.exe.config
+C:\Users\UCLAB825\Downloads\semana9\semana9\bin\Debug\semana9.exe
+C:\Users\UCLAB825\Downloads\semana9\semana9\bin\Debug\semana9.pdb
+C:\Users\UCLAB825\Downloads\semana9\semana9\bin\Debug\biblioteca.dll
+C:\Users\UCLAB825\Downloads\semana9\semana9\bin\Debug\biblioteca.pdb
+C:\Users\UCLAB825\Downloads\semana9\semana9\obj\Debug\semana9.csproj.AssemblyReference.cache
+C:\Users\UCLAB825\Downloads\semana9\semana9\obj\Debug\semana9.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB825\Downloads\semana9\semana9\obj\Debug\semana9.csproj.Up2Date
+C:\Users\UCLAB825\Downloads\semana9\semana9\obj\Debug\semana9.exe
+C:\Users\UCLAB825\Downloads\semana9\semana9\obj\Debug\semana9.pdb
+C:\Users\UCLAB825\Downloads\semana9\semana9\obj\Debug\semana9.exe.config

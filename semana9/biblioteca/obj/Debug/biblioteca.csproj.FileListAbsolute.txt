@@ -1,0 +1,6 @@
+C:\Users\UCLAB825\Downloads\semana9\biblioteca\bin\Debug\biblioteca.dll
+C:\Users\UCLAB825\Downloads\semana9\biblioteca\bin\Debug\biblioteca.pdb
+C:\Users\UCLAB825\Downloads\semana9\biblioteca\obj\Debug\biblioteca.csproj.AssemblyReference.cache
+C:\Users\UCLAB825\Downloads\semana9\biblioteca\obj\Debug\biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB825\Downloads\semana9\biblioteca\obj\Debug\biblioteca.dll
+C:\Users\UCLAB825\Downloads\semana9\biblioteca\obj\Debug\biblioteca.pdb
